@@ -1,0 +1,8 @@
+name: Probe
+on:
+  workflow_dispatch:
+jobs:
+  macos:
+    runs-on: macos-14
+    steps:
+      - run: echo "macos ok"; sw_vers; xcodebuild -version
